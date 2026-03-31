@@ -1,0 +1,7 @@
+name = "ipinfo"
+main = "src/index.ts"
+compatibility_date = "2025-03-31"
+
+routes = [
+  { pattern = "ip.nkt.me", custom_domain = true },
+]
