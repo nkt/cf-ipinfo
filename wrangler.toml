@@ -1,4 +1,4 @@
-name = "ipinfo"
+name = "ip-info"
 main = "src/index.ts"
 compatibility_date = "2025-03-31"
 
